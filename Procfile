@@ -1,0 +1,1 @@
+web: streamlit run phi.py --server.port $PORT
